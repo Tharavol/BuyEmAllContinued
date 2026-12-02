@@ -2,6 +2,11 @@
 
 All notable changes to BuyEmAll Continued are documented in this file. The original BuyEmAll's release notes follow under [Upstream history](#upstream-history).
 
+## [Unreleased]
+
+### Changed
+- Supports World of Warcraft 12.1.7: the TOC Interface is now 120107 for retail, alongside 16001 for World of Warcraft: Forever.
+
 ## [4.1.7] - 2026-11-21
 
 ### Added
